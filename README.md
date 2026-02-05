@@ -8,3 +8,10 @@ I enjoy working with **Java**, **Spring Boot**, and modern backend technologies,
 This GitHub is a collection of my learning journey — from core Java concepts to backend projects, APIs, and cloud-ready applications. I believe in writing clean, maintainable code and learning by building.
 
 🚀 Always learning. Always improving.
+
+
+## 🛠 Tech Stack
+- Languages: Java, Python, SQL
+- Frameworks: Spring Boot, Spring MVC
+- Databases: MySQL, PostgreSQL
+- Tools: Git, Maven, Docker
